@@ -11,7 +11,6 @@ export type DifficultyLevel = 'سهل' | 'متوسط' | 'صعب' | 'شديد ا�
 
 export type CoverMotif =
   | 'witcher'
-  | 'fortnite'
   | 'rocket'
   | 'forza'
   | 'halo'
@@ -19,6 +18,16 @@ export type CoverMotif =
   | 'tlou'
   | 'gow'
   | 'spiderman'
+  | 'valorant'
+  | 'cs2'
+  | 'warzone'
+  | 'eafc'
+  | 're4'
+  | 'zelda'
+  | 'bg3'
+  | 'sekiro'
+  | 'tsushima'
+  | 'gt7'
   | 'custom';
 
 export interface GameEdition {
